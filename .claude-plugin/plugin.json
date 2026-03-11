@@ -1,0 +1,8 @@
+{
+  "name": "page-review-playground",
+  "version": "1.0.0",
+  "description": "Interactive HTML playground for visually reviewing OkraPDF document extractions — approve or flag entities page-by-page.",
+  "author": "OkraPDF",
+  "homepage": "https://github.com/okrapdf/claude-plugin-page-review",
+  "license": "Apache-2.0"
+}

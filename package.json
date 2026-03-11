@@ -1,0 +1,12 @@
+{
+  "name": "@okrapdf/claude-plugin-page-review",
+  "version": "1.0.0",
+  "description": "Claude Code plugin for visually reviewing OkraPDF document extractions",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/okrapdf/claude-plugin-page-review.git"
+  },
+  "homepage": "https://github.com/okrapdf/claude-plugin-page-review",
+  "type": "module"
+}
